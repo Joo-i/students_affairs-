@@ -1,0 +1,36 @@
+C:\Users\DELL\source\repos\student affair\student affair\bin\Debug\net8.0-windows\student affair.exe
+C:\Users\DELL\source\repos\student affair\student affair\bin\Debug\net8.0-windows\student affair.deps.json
+C:\Users\DELL\source\repos\student affair\student affair\bin\Debug\net8.0-windows\student affair.runtimeconfig.json
+C:\Users\DELL\source\repos\student affair\student affair\bin\Debug\net8.0-windows\student affair.dll
+C:\Users\DELL\source\repos\student affair\student affair\bin\Debug\net8.0-windows\student affair.pdb
+C:\Users\DELL\source\repos\student affair\student affair\obj\Debug\net8.0-windows\student_affair.student.resources
+C:\Users\DELL\source\repos\student affair\student affair\obj\Debug\net8.0-windows\student affair.csproj.GenerateResource.cache
+C:\Users\DELL\source\repos\student affair\student affair\obj\Debug\net8.0-windows\student affair.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\student affair\student affair\obj\Debug\net8.0-windows\student affair.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\student affair\student affair\obj\Debug\net8.0-windows\student affair.AssemblyInfo.cs
+C:\Users\DELL\source\repos\student affair\student affair\obj\Debug\net8.0-windows\student affair.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\student affair\student affair\obj\Debug\net8.0-windows\student affair.dll
+C:\Users\DELL\source\repos\student affair\student affair\obj\Debug\net8.0-windows\refint\student affair.dll
+C:\Users\DELL\source\repos\student affair\student affair\obj\Debug\net8.0-windows\student affair.pdb
+C:\Users\DELL\source\repos\student affair\student affair\obj\Debug\net8.0-windows\student affair.genruntimeconfig.cache
+C:\Users\DELL\source\repos\student affair\student affair\obj\Debug\net8.0-windows\ref\student affair.dll
+C:\Users\DELL\source\repos\student affair\student affair\obj\Debug\net8.0-windows\student_affair.GetAllSt.resources
+C:\Users\DELL\source\repos\student affair\student affair\obj\Debug\net8.0-windows\student_affair.GetById.resources
+D:\vs stuff\stuff\student affair\student affair\bin\Debug\net8.0-windows\student affair.exe
+D:\vs stuff\stuff\student affair\student affair\bin\Debug\net8.0-windows\student affair.deps.json
+D:\vs stuff\stuff\student affair\student affair\bin\Debug\net8.0-windows\student affair.runtimeconfig.json
+D:\vs stuff\stuff\student affair\student affair\bin\Debug\net8.0-windows\student affair.dll
+D:\vs stuff\stuff\student affair\student affair\bin\Debug\net8.0-windows\student affair.pdb
+D:\vs stuff\stuff\student affair\student affair\obj\Debug\net8.0-windows\student_affair.student.resources
+D:\vs stuff\stuff\student affair\student affair\obj\Debug\net8.0-windows\student_affair.GetAllSt.resources
+D:\vs stuff\stuff\student affair\student affair\obj\Debug\net8.0-windows\student_affair.GetById.resources
+D:\vs stuff\stuff\student affair\student affair\obj\Debug\net8.0-windows\student affair.csproj.GenerateResource.cache
+D:\vs stuff\stuff\student affair\student affair\obj\Debug\net8.0-windows\student affair.GeneratedMSBuildEditorConfig.editorconfig
+D:\vs stuff\stuff\student affair\student affair\obj\Debug\net8.0-windows\student affair.AssemblyInfoInputs.cache
+D:\vs stuff\stuff\student affair\student affair\obj\Debug\net8.0-windows\student affair.AssemblyInfo.cs
+D:\vs stuff\stuff\student affair\student affair\obj\Debug\net8.0-windows\student affair.csproj.CoreCompileInputs.cache
+D:\vs stuff\stuff\student affair\student affair\obj\Debug\net8.0-windows\student affair.dll
+D:\vs stuff\stuff\student affair\student affair\obj\Debug\net8.0-windows\refint\student affair.dll
+D:\vs stuff\stuff\student affair\student affair\obj\Debug\net8.0-windows\student affair.pdb
+D:\vs stuff\stuff\student affair\student affair\obj\Debug\net8.0-windows\student affair.genruntimeconfig.cache
+D:\vs stuff\stuff\student affair\student affair\obj\Debug\net8.0-windows\ref\student affair.dll
